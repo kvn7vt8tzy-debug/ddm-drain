@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kvn7vt8tzy-debug.github.io/ddm-drain/sitemap.xml
